@@ -1,7 +1,7 @@
 BitSkipper — third-party notices
 
 Fonts: hooge 05_57 and hooge 06_56. ©2002 www.miniml.com, design by Craig Kroeger.
-Only baked glyph shapes used by the title, controls and pause screens are included in the ROM.
+The game uses baked lettering on its interface screens.
 
 The notices below apply to the named third-party components.
 
