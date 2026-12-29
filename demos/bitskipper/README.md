@@ -1,4 +1,4 @@
-# bzor BitSkipper v1.1.0
+# bzor BitSkipper v1.1.1
 
 Paddle across the basin, take flight and dive below the surface. Stay close to a creature and keep it in view to scan it. Record four of the six species, then return to the beacon for pickup.
 
@@ -6,8 +6,8 @@ Leave the title screen idle for 20 seconds to watch the full tour. Press Start d
 
 ## Play on SummerCart64
 
-1. Download and extract `bzor-bitskipper-v1.1.0.zip`.
-2. Copy `bzor-bitskipper-v1.1.0.z64` to your SummerCart64 SD card.
+1. Download and extract `bzor-bitskipper-v1.1.1.zip`.
+2. Copy `bzor-bitskipper-v1.1.1.z64` to your SummerCart64 SD card.
 3. Launch the ROM from the cartridge menu with a controller in port 1.
 
 ## Controls
